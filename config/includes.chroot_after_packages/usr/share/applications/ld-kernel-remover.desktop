@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kernel Remover
+Exec=sh -c kernel-remover
+StartupNotify=false
+Terminal=false
+Icon=applications-engineering
+Categories=ld-misc-tools;
