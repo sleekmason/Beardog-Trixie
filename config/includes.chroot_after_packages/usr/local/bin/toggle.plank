@@ -1,0 +1,8 @@
+#!/bin/bash
+if pgrep -x plank > /dev/null; then
+    pkill -x plank
+    notify-send -i plank-reloaded -t 3000 "Plank Off"
+else
+    setsid -f plank >/dev/null 2>&1
+    notify-send -i plank-reloaded -t 3000 "Plank On"
+fi

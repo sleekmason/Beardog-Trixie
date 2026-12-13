@@ -61,6 +61,7 @@ Jgmenu Match,        jg-menu-theme,                                 org.xfce.set
 Notification Sounds, notification-sounds,                           org.xfce.settings.manager
 OSprober On/Off,     osprober-toggle,                               org.xfce.settings.manager
 Picom On/Off,        toggle.picom,                                  org.xfce.settings.manager
+Plank Dock On/Off,   toggle.plank,                                  org.xfce.settings.manager
 Sexy Bash Prompt,    toggle.sexy,                                   org.xfce.settings.manager
 Terminal Choice,     x-terminal-emulator -T 'Terminal Choice' -e "sudo update-alternatives --config x-terminal-emulator", org.xfce.settings.manager
 Tint2 On/Off,        toggle.tint2,                                  org.xfce.settings.manager
@@ -85,6 +86,8 @@ Keybinds Conf (sxhkd), geany ~/.config/openbox/sxhkdrc-open,                    
 Login Options,         login-options,                                                        user_icon
 Logout Options,        logout-theme-chooser,                                                 /usr/share/icons/ld-icons/pixmaps/exit4.png
 Openbox Settings,      obconf,                                                               obconf
+Picom Conf,            geany ~/.config/picom.conf,                                           document-properties
+Plank Preferences,     plank --preferences,                                                  plank-reloaded
 Power Manager,         mate-power-preferences,                                               mate-power-manager
 Random BG Conf,        geany ~/.config/random-bg.conf,                                       document-properties
 System Settings,       xfce4-settings-manager,                                               org.xfce.settings.manager

@@ -27,8 +27,9 @@ dbus-bin
 dbus-broker
 dbus-user-session
 dbus-x11
-dconf-gsettings-backend
+dconf-cli
 dconf-editor
+dconf-gsettings-backend
 desktop-base
 dialog
 dnsmasq-base
@@ -92,6 +93,7 @@ libqt5svg5
 librsvg2-common
 locales
 lsb-release
+lxmenu-data
 lxrandr
 manpages
 mate-polkit

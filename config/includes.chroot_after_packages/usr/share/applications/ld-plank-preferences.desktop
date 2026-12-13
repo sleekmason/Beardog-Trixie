@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Plank Preferences
+Comment=Plank Preferences
+Categories=Utility;
+Type=Application
+Exec=plank --preferences
+Icon=plank-reloaded
+Terminal=false
+NoDisplay=false

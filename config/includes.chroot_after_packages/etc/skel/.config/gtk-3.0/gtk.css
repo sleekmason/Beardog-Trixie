@@ -1,0 +1,7 @@
+/* tooltip bg/fg for Plank with transparency enabled. */
+tooltip,
+.tooltip,
+tooltip.background {
+    background-color: #17181A;
+    color: #ffffff;
+}
