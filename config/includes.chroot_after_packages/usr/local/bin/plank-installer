@@ -1,0 +1,47 @@
+#!/bin/bash
+echo ""
+read -r -p "  [0;32m Plank Installer[0m
+
+   Plank Reloaded is a fork of the original Plank project, providing
+   a simple dock for X11 desktop environments.
+
+   [0;33mhttps://github.com/zquestz/plank-reloaded[0m
+   
+   [0;32m-----------------------------------------------------------------
+   
+   Please press enter to install Plank.
+   
+   -----------------------------------------------------------------[0m
+      
+   Or close this terminal window to quit the install." ;
+   if : >/dev/tcp/8.8.8.8/53; then
+echo ""
+echo ""
+cd /tmp || exit &&
+rm -f /tmp/plank*
+wget --prefer-family=IPv4 https://raw.githubusercontent.com/sleekmason/packages/master/plank-reloaded-debian_0.11.179-1_amd64.deb --show-progress -q
+echo ""
+echo ""
+sudo apt update && sudo apt install -y /tmp/./plank-reloaded-debian_0.11.179-1_amd64.deb
+sed -i '/toggle.plank.*/d' ~/.config/jgmenu/prepend.csv &&
+sed -i '/Sexy/i Plank On/Off,               toggle.plank,                                  org.xfce.settings.manager' ~/.config/jgmenu/prepend.csv
+killall -q jgmenu
+echo ""
+echo "[0;33m-------------------------------------------------------------------"
+echo ""
+echo "   All Finished!"
+echo "   You should find a new menu entry in the Toggles Menu."
+echo ""
+echo "-------------------------------------------------------------------[0m"
+echo ""
+echo ""
+else
+echo ""
+ echo "   -------------------------------------------------------"
+ echo ""
+ echo "   No Internet connection. Please connect and try again."
+ echo ""
+ echo "   -------------------------------------------------------"
+echo ""
+fi
+read -n1 -p " Press any key to quit this dialog ... "
