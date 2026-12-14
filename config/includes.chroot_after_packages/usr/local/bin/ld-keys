@@ -21,6 +21,7 @@ declare -A FRIENDLY_NAMES=(
   ["pkill -USR1 -x sxhkd"]="Reload sxhkd"
   ["ld-keys"]="Show Keybinds"
   ["openbox-reconfigure-toggle"]="Openbox --reconfigure"
+  ["toggle.plank"]="Plank Dock On/Off"
 
   ["xdmenu"]="Dmenu"
   ["jgmenu_run"]="jgmenu"

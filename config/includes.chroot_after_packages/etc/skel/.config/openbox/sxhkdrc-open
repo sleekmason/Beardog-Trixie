@@ -41,6 +41,10 @@ shift + mod4 + w
 # Picom.
 mod4 + p
 	toggle.picom
+	
+# Plank
+shift + mod4 + p
+	toggle.plank	
 
 # terminal.
 mod4 + Return
