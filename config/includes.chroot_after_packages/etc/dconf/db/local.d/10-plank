@@ -2,7 +2,7 @@
 alignment='center'
 auto-pinning=true
 current-workspace-only=false
-dock-items=['workspaces.dockitem', 'separator.dockitem', 'applications.dockitem', 'thunar.dockitem', 'xfce4-terminal.dockitem']
+dock-items=['workspaces.dockitem', 'separator.dockitem', 'applications.dockitem', 'thunar.dockitem', 'xfce4-terminal.dockitem' , 'separator-1.dockitem']
 gap-size=0
 hide-delay=0
 hide-mode='none'
