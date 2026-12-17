@@ -45,6 +45,7 @@ Key Bindings,       x-terminal-emulator -T 'Keybinds' -e bash -c "ld-keys",  pre
 QBittorrent,        qbittorrent,                      qbittorrent
 Screenshot,         xfce4-screenshooter,              preferences-desktop-display
 Synaptic,           gksudo synaptic,                  synaptic
+Timeshift,          timeshift-launcher,               timeshift
 Upgrade Options,    update-options,                   system-software-update
 USBImager,          /usr/local/bin/usbimager,         usbimager
 Wallpaper Maker,    wallpaper-maker,                  applications-graphics

@@ -152,6 +152,7 @@ systemd-resolved
 systemd-timesyncd
 tasksel
 telnet
+timeshift
 tint2
 thunar
 thunar-archive-plugin
