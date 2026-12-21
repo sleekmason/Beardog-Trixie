@@ -42,8 +42,8 @@ shift + mod4 + w
 mod4 + p
 	toggle.picom
 	
-# Plank
-shift + mod4 + p
+# Plank Dock
+shift + mod4 + d
 	toggle.plank	
 
 # terminal.
