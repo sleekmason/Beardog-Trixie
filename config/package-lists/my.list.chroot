@@ -80,6 +80,7 @@ libfile-mimeinfo-perl
 libfm-modules
 libfuse2t64
 libglib2.0-bin
+libgdk-pixbuf2.0-bin
 libinput-tools
 libidn2-0
 liblockfile-bin

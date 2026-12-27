@@ -3,10 +3,23 @@
 appdir=$(mktemp -d) || exit 1
 trap 'rm -rf "$appdir"' EXIT
 for d in /usr/share/applications /usr/local/share/applications "$HOME/.local/share/applications"; do
-    [ -d "$d" ] && find "$d" -maxdepth 1 -name '*.desktop' -exec ln -sf -t "$appdir" {} +
+    [ -d "$d" ] && find "$d" -maxdepth 1 -name '*.desktop' -exec cp -f -t "$appdir" {} + 2>/dev/null
+done
+
+# Shorten names to 16 characters
+sed -i -E 's/^(Name(\[[^]]*\])?=.{17}).{2,}$/\1…/' "$appdir"/*.desktop
+
+# Scale icons to 48px
+grep -m1 '^Icon=/' "$appdir"/*.desktop | while IFS= read -r line; do
+    file=${line%%:Icon=*}
+    icon=${line#*:Icon=}
+    png="${file%.desktop}.png"
+    gdk-pixbuf-thumbnailer -s 48 "$icon" "$png" 2>/dev/null &&
+        sed -i "s|^Icon=/.*|Icon=$png|" "$file"
 done
 
     yad --icons --read-dir="$appdir" --geometry=224x640+244+42 \
+    --icon-size=48 --item-width=120 \
     --sort-by-name --single-click --skip-taskbar \
     --title="Icon Menu" --no-buttons --escape-ok \
     --term='x-terminal-emulator -e %s' \
