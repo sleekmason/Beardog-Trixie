@@ -114,7 +114,7 @@
 		<!--<separator/> -->
 		<!-- <menu id="/Debian"/> -->
 		<separator/>
-		<menu execute="/usr/bin/obamenu" icon="/usr/share/icons/ld-icons/debian-logo.png" id="applications-menu" label="All Programs"/>
+		<menu execute="obamenu" icon="/usr/share/icons/ld-icons/debian-logo.png" id="applications-menu" label="All Programs"/>
 		<separator/>
 		<menu icon="/usr/share/icons/gnome/24x24/categories/preferences-other.png" id="root-menu-4985" label="Utilities">
 			<item icon="/usr/share/icons/gnome/24x24/categories/applications-other.png" label="Gparted">

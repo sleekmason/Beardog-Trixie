@@ -17,7 +17,7 @@ Restart, openbox --restart; conkyrestart, emblem-synchronizing
 Exit,               ld-logout,                 application-exit
 
 ^tag(quickgrab)
-Recent Files,^pipe(jgmenu_run ob --cmd="pipe-recent-files",folder
+Recent Files,^pipe(jgmenu_run ob --cmd="pipe-recent-files"),folder
 Root Folders,^checkout(rootfiles),folder
 Geany,              geany,	                       geany
 Development,^checkout(development),applications-development

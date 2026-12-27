@@ -1,7 +1,13 @@
-#!/bin/bash
+ #!/bin/bash
 
-    yad --icons --read-dir=/usr/share/applications --geometry=224x640+244+42 \
-    --sort-by-name --single-click \
+appdir=$(mktemp -d) || exit 1
+trap 'rm -rf "$appdir"' EXIT
+for d in /usr/share/applications /usr/local/share/applications "$HOME/.local/share/applications"; do
+    [ -d "$d" ] && find "$d" -maxdepth 1 -name '*.desktop' -exec ln -sf -t "$appdir" {} +
+done
+
+    yad --icons --read-dir="$appdir" --geometry=224x640+244+42 \
+    --sort-by-name --single-click --skip-taskbar \
     --title="Icon Menu" --no-buttons --escape-ok \
     --term='x-terminal-emulator -e %s' \
     --window-icon=applications-other
