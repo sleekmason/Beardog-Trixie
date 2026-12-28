@@ -30,6 +30,10 @@ mod4 + j
 mod4 + c
 	conky-toggle
 
+# Icon Menu.
+mod4 + i
+	icon-menu
+
 # Toggle tint2 panel on/off.
 mod4 + w
 	toggle.tint2

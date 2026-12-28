@@ -10,6 +10,7 @@ Dmenu =		         super + F3
 Editor =             super + e
 File Manager =       super + t
 Gammy =              super + g    
+Icon Menu =          super + i
 Jgmenu =             super + j
 Logout =             super + x
 Logout-alt =         super + shift + x
