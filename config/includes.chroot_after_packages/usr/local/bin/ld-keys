@@ -25,6 +25,7 @@ declare -A FRIENDLY_NAMES=(
 
   ["xdmenu"]="Dmenu"
   ["jgmenu_run"]="jgmenu"
+  ["icon-menu"]="Icon Menu"
 
   ["conky-toggle"]="Conky Chooser (if installed)"
   ["toggle.ld"]="Hotcorners Toggle"
