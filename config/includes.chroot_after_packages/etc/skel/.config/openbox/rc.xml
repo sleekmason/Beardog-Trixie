@@ -902,5 +902,10 @@
 
   # end of the example
 -->
+    <application title="Icon Menu">
+      <focus>yes</focus>
+      <skip_taskbar>yes</skip_taskbar>
+      <skip_pager>yes</skip_pager>
+    </application>
   </applications>
 </openbox_config>
