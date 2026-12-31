@@ -1,19 +1,11 @@
 #!/bin/bash
-FILE="$HOME/.config/openbox/autostart"
+autostart="$HOME/.config/openbox/autostart"
+main_dock='(/usr/bin/)?plank'
 
-if pgrep -x plank > /dev/null; then
-    pkill -x plank
-    sed -i -E 's/^([[:space:]]*)(plank( .*)?&[[:space:]]*)$/\1# \2/' "$FILE"
+if pgrep -fx "$main_dock" > /dev/null; then
+    pkill -fx "$main_dock"
+    sed -i -E 's/^([[:space:]]*)(plank ?&[[:space:]]*)$/\1# \2/' "$autostart"
 else
-    ENABLED=$(gsettings get net.launchpad.plank enabled-docks 2>/dev/null)
-    ENABLED=${ENABLED:-"['dock1']"}
     setsid -f plank >/dev/null 2>&1
-
-    for dir in "$HOME"/.config/plank/*/launchers; do
-        [ -d "$dir" ] || continue
-        name=$(basename "$(dirname "$dir")")
-        [[ $ENABLED == *"'$name'"* ]] && continue
-        setsid -f plank -n "$name" >/dev/null 2>&1
-    done
-    sed -i -E 's/^([[:space:]]*)# ?(plank( .*)?&[[:space:]]*)$/\1\2/' "$FILE"
+    sed -i -E 's/^([[:space:]]*)# ?(plank ?&[[:space:]]*)$/\1\2/' "$autostart"
 fi
